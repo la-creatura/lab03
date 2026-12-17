@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Lab 03 PostgreSQL",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "library_lab3",
+      "Username": "postgres",
+      "SSLMode": "prefer"
+    }
+  }
+}
